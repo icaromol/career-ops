@@ -319,3 +319,8 @@ web/out/
 # Regenerate with `npm run harvest:buildlist`.
 buildlist-*.yml
 buildlist-*.yml.progress.json
+
+# local-only: personal drafts, scratch and per-user agent permissions
+prompt-*.txt
+tmp-*.json
+.claude/settings.json
